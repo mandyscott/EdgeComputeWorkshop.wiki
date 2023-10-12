@@ -13,4 +13,17 @@
 1. Install the Fastly CLI
 Fastly's CLI "fastly" is an [open-source](https://github.com/fastly/cli) command line tool for interacting with the [Fastly API](https://developer.fastly.com/reference/api). Use it to create services, manage backends and domains, upload VCL or build and deploy Compute@Edge packages. Convenient access to Fastly from where you are working with your code, or from your CI environment.
 [https://developer.fastly.com/learning/tools/cli/#installing](https://developer.fastly.com/learning/tools/cli/#installing)
+2. Check the installation
+`$ fastly version`
+3. (Optional) Setup your credentials
+This is optional until you reach the publish or deploy step and want to push your code to Fastly.
+For this you will need your login
+`$ fastly profile create`
+## Creating an Edge Compute project
+
+`$ fastly compute init`
+
+`$ fastly compute serve`
+
+`$ fastly compute publish`
 
