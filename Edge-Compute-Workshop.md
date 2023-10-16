@@ -52,4 +52,17 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 # Exercises
 
-1. 
+## Hello World
+
+1. If you have not done so already, do `fastly compute init` for the language of your choice.
+2. Update the contents of the page to include your name or some other recognizable change.
+
+## Caching Concepts
+
+## Load Balancing
+
+https://developer.fastly.com/learning/concepts/load-balancing/
+
+## Service Chaining
+
+![Service Chaining with Fastly](https://developer.fastly.com/static/34d334d1990001cac1846d65ac22b2e5/schain-precomposed.svg)
