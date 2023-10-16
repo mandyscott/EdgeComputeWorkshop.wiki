@@ -42,10 +42,14 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 1. Fastly API Token https://docs.fastly.com/en/guides/using-api-tokens
 
-2. Setup your credentials. This is optional until you reach the publish or deploy step and want to push your code to Fastly. For this, you will need your API Token.
+2. Set up your credentials. This is optional until you reach the publish or deploy step and want to push your code to Fastly. For this, you will need your API Token.
 
 `$ fastly profile create`
 
 3. Push to Fastly
 
 `$ fastly compute publish`
+
+# Exercises
+
+1. 
