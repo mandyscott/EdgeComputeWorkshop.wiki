@@ -8,9 +8,9 @@
 
 2. Your preferred development language toolchain
 
-> * Fastly currently supports the following languages with SDKs:
+* Fastly currently supports the following languages with SDKs:
 
-> > * JavaScript / NodeJS https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
+** JavaScript / NodeJS https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
 > > * Rust https://www.rust-lang.org/tools/install
 > > * Go https://go.dev/doc/install
 > > * TinyGo https://tinygo.org/getting-started/install/
