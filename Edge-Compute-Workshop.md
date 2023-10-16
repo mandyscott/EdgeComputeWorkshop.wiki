@@ -1,6 +1,4 @@
-# Fastly Forward 2023
-
-## Prerequisites
+# Prerequisites
 
 1. Laptop or Computer (Mac/Linux/Windows)
 
@@ -30,7 +28,7 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 `$ fastly version`
 
-## Getting Started Instructions
+# Getting Started Instructions
 
 1. Initialise a project
 
@@ -40,7 +38,7 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 `$ fastly compute serve`
 
-## Publish and Run on Fastly
+# Publish and Run on Fastly
 
 1. Fastly API Token https://docs.fastly.com/en/guides/using-api-tokens
 
