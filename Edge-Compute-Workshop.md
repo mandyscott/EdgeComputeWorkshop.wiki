@@ -65,4 +65,4 @@ https://developer.fastly.com/learning/concepts/load-balancing/
 
 ## Service Chaining
 
-![Service Chaining with Fastly](https://developer.fastly.com/static/34d334d1990001cac1846d65ac22b2e5/schain-precomposed.svg)
+![Service Chaining with Fastly](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/448f1232-ec0c-4f2e-8e4f-0810f1d51848)
