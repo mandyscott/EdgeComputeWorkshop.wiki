@@ -1,6 +1,7 @@
 # Fastly Forward 2023
 ## Prerequisites
-1. Laptop (Mac/Linux/Windows)
+1. Laptop or Computer (Mac/Linux/Windows)
+2. Git https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 2. Your preferred development language toolchain.
 > * Fastly currently supports the following languages with SDKs:
 > > * JavaScript / NodeJS
