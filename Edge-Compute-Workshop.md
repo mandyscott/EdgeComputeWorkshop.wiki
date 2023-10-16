@@ -11,7 +11,7 @@
 > > 1. JavaScript / NodeJS https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
 > > > * Compiling JavaScript applications for Compute@Edge requires a recent version of [Node.js](https://nodejs.org/) (>= 16.6). Before building the app, you also need to be able to install dependencies using the [npm package manager](https://www.npmjs.com/) or an alternative.
 > > 2. Rust https://www.rust-lang.org/tools/install
-> > > * Compiling Rust applications for Compute@Edge requires that you have rustup installed, along with Rust's stable channel and the wasm32-wasi toolchain. Install Rust and its dependencies using rustup so you can begin building Compute@Edge services.
+> > > * Compiling Rust applications for Compute@Edge requires that you have rustup installed, along with Rust's stable channel and the wasm32-wasi toolchain. Install Rust and its dependencies using rustup so you can begin building Compute@Edge services. More detailed steps can be found at https://developer.fastly.com/learning/compute/#install-language-tooling under the "Rust" section.
 > > 3. Go https://go.dev/doc/install
 > > > * Compiling Go applications for Compute@Edge requires Go 1.21 or higher.
 > > 4. TinyGo https://tinygo.org/getting-started/install/
