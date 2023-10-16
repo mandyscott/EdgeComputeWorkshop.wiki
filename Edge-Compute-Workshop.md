@@ -34,13 +34,15 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 # 2. Getting Started Instructions
 
-1. Create a new empty directory for your project
+1. Create a new empty directory for your project and go into it
 
-`mkdir hello-world` (or the equivalent in your OS)
+`mkdir hello-world && cd hello-world` (or the equivalent in your OS)
 
 2. Initialise a project
 
 `$ fastly compute init`
+
+![fastly-compute-init](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/ce350c3e-21de-4def-b874-630aae9b6163)
 
 3. Locally run and test
 
@@ -48,9 +50,9 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 # 3. Publish and Run on Fastly
 
-1. Fastly API Token https://docs.fastly.com/en/guides/using-api-tokens
+1. Create a Fastly API User Token https://docs.fastly.com/en/guides/using-api-tokens (not an Automation token for now).
 
-2. Set up your credentials. This is optional until you reach the publish or deploy step and want to push your code to Fastly. For this, you will need your API Token.
+2. Set up your credentials in the Fastly CLI. This is optional until you reach the publish or deploy step and want to push your code to Fastly. For this, you will need your API Token.
 
 `$ fastly profile create`
 
