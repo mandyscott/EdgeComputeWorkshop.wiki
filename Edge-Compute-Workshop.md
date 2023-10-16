@@ -34,11 +34,15 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 # 2. Getting Started Instructions
 
-1. Initialise a project
+1. Create a new empty directory for your project
+
+`mkdir hello-world` (or the equivalent in your OS)
+
+2. Initialise a project
 
 `$ fastly compute init`
 
-2. Locally run and test
+3. Locally run and test
 
 `$ fastly compute serve`
 
