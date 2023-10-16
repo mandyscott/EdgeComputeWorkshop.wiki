@@ -1,4 +1,4 @@
-# Prerequisites
+# 1. Prerequisites
 
 1. Laptop or Computer (Mac/Linux/Windows)
 
@@ -28,7 +28,7 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 `$ fastly version`
 
-# Getting Started Instructions
+# 2. Getting Started Instructions
 
 1. Initialise a project
 
@@ -38,7 +38,7 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 `$ fastly compute serve`
 
-# Publish and Run on Fastly
+# 3. Publish and Run on Fastly
 
 1. Fastly API Token https://docs.fastly.com/en/guides/using-api-tokens
 
@@ -50,19 +50,19 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 `$ fastly compute publish`
 
-# Exercises
+# 4. Exercises
 
-## Hello World
+## 1. Hello World
 
 1. If you have not done so already, do `fastly compute init` for the language of your choice.
 2. Update the contents of the page to include your name or some other recognizable change.
 
-## Caching Concepts
+## 2. Caching Concepts
 
-## Load Balancing
+## 3. Load Balancing
 
 https://developer.fastly.com/learning/concepts/load-balancing/
 
-## Service Chaining
+## 4. Service Chaining
 
 ![Service Chaining with Fastly](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/448f1232-ec0c-4f2e-8e4f-0810f1d51848)
