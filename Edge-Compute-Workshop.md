@@ -63,6 +63,13 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 https://developer.fastly.com/learning/concepts/load-balancing/
 
-## 4. Service Chaining
+## 4. Service Chaining and Shielding
 
-![Service Chaining with Fastly](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/448f1232-ec0c-4f2e-8e4f-0810f1d51848)
+![Service Chaining](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/448f1232-ec0c-4f2e-8e4f-0810f1d51848)
+
+Currently, Compute@Edge does not support shielding
+![Shielding](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/1f00aaf3-ad66-41e6-b29c-abf8ded27270)
+
+![Chaining vs Shielding](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/5ba8f287-7530-403c-9d6f-690690ebb0f8)
+
+<img width="1788" alt="Screenshot 2023-10-16 at 7 56 44 pm" src="">
