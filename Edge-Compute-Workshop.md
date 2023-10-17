@@ -76,6 +76,8 @@ In your browser you should see this:
 
 # 4. Exercises
 
+While not important for the first few simpler exercises, please be aware there are some considerations around the sizes of memory and data for Compute, see the links in section [5. Useful Links](https://github.com/mandyscott/EdgeComputeWorkshop/wiki/Edge-Compute-Workshop#5-useful-links)
+
 ## 1. Hello World
 
 If you have not done so already following the instructions above, do `fastly compute init` for the language of your choice.
@@ -147,7 +149,7 @@ ${\color{lightgreen}Answer: }$ .
 
 # 5. Useful Links
 
-* ![Compute Limitations and Constraints](https://developer.fastly.com/learning/compute/#limitations-and-constraints)
-* ![Fastly Account Resource Limits](https://docs.fastly.com/en/guides/resource-limits)
+* [Compute Limitations and Constraints](https://developer.fastly.com/learning/compute/#limitations-and-constraints)
+* [Fastly Account Resource Limits](https://docs.fastly.com/en/guides/resource-limits)
 
 Note: if you have a paid account, we can often increase these limitations to better suit your needs!
