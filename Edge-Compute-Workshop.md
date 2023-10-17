@@ -38,6 +38,8 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 `mkdir hello-world && cd hello-world` (or the equivalent in your OS)
 
+In this case we are naming the project "hello-world" but feel free to use a name of your choice.
+
 2. Initialise a project
 
 `$ fastly compute init`
@@ -47,6 +49,8 @@ https://developer.fastly.com/learning/tools/cli/#installing
 3. Locally run and test
 
 `$ fastly compute serve`
+
+![fastly-compute-init](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/6c914c86-9295-4a8e-8470-afcd5fd69879)
 
 # 3. Publish and Run on Fastly
 
