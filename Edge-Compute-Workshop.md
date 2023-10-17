@@ -9,7 +9,7 @@
 4. Git https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 
 5. Your preferred development language tooling
-> * [[Fastly currently supports the following languages with SDKs|internal-ref]]	[Markdown - Link](#Link):
+> * Fastly currently supports the following languages with SDKs:
 > > 1. JavaScript / NodeJS https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
 > > > * Compiling JavaScript applications for Compute requires a recent version of [Node.js](https://nodejs.org/) (>= 16.6). Before building the app, you also need to be able to install dependencies using the [npm package manager](https://www.npmjs.com/) or an alternative.
 > > 2. Rust https://www.rust-lang.org/tools/install
