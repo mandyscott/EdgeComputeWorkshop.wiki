@@ -44,6 +44,8 @@ In this case we are naming the project "hello-world" but feel free to use a name
 
 `$ fastly compute init`
 
+Follow the instructions in the prompts:
+
 ![fastly-compute-init](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/ce350c3e-21de-4def-b874-630aae9b6163)
 
 3. Locally run and test
@@ -51,6 +53,14 @@ In this case we are naming the project "hello-world" but feel free to use a name
 `$ fastly compute serve`
 
 ![fastly-compute-init](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/6c914c86-9295-4a8e-8470-afcd5fd69879)
+
+Visit the URL provided in the output. It should look like this "http://127.0.0.1:7676". If everything works as expected you should see this in the terminal:
+
+<img width="704" alt="Screenshot 2023-10-17 at 12 39 41 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/58c89ce3-6124-420a-958f-6634e070b9a5">
+
+In your browser you should see this:
+
+<img width="1164" alt="Screenshot 2023-10-17 at 12 40 15 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/9ee999b0-e1e0-4ef9-9636-44575e414e11">
 
 # 3. Publish and Run on Fastly
 
