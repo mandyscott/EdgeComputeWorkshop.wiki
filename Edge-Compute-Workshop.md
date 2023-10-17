@@ -78,8 +78,14 @@ In your browser you should see this:
 
 ## 1. Hello World
 
-1. If you have not done so already, do `fastly compute init` for the language of your choice.
-2. Update the contents of the page to include your name or some other recognizable change.
+If you have not done so already following the instructions above, do `fastly compute init` for the language of your choice.
+
+${\color{fuchsia}Challenge: }$ Update the contents of the page to include your name or some other recognizable change.
+
+${\color{lightgreen}Answer: }$ I changed the title and replaced the iframe with my own content.
+
+<img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
+<img width="391" alt="Screenshot 2023-10-17 at 1 13 19 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/375d2a98-758a-4ed4-989c-250b0ba2dc78">
 
 ## 2. Caching Concepts
 
