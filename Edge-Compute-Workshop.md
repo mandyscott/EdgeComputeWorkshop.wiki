@@ -1,13 +1,15 @@
 # 1. Prerequisites
 
-1. Laptop or Computer (Mac/Linux/Windows)
+## 1. Laptop or Computer (Mac/Linux/Windows)
 
-2. Git https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+## 2. Internet access
 
-3. Your preferred development language tooling
+## 3. Practical working knowledge of a programming language, preferably one of the supported (SDK languages)[https://github.com/mandyscott/EdgeComputeWorkshop/wiki/Edge-Compute-Workshop/#5-your-preferred-development-language-tooling]
 
+## 4. Git https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+
+## 5. Your preferred development language tooling
 > * Fastly currently supports the following languages with SDKs:
-
 > > 1. JavaScript / NodeJS https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
 > > > * Compiling JavaScript applications for Compute requires a recent version of [Node.js](https://nodejs.org/) (>= 16.6). Before building the app, you also need to be able to install dependencies using the [npm package manager](https://www.npmjs.com/) or an alternative.
 > > 2. Rust https://www.rust-lang.org/tools/install
@@ -16,19 +18,18 @@
 > > > * Compiling Go applications for Compute requires Go 1.21 or higher.
 > > 4. TinyGo https://tinygo.org/getting-started/install/
 > > > * Compiling TinyGo applications for Compute requires [TinyGo](https://tinygo.org/) 0.26.0 or higher.
-
 > * You may also choose to use another language if you are prepared and able to compile your code to a WASM binary (This will be much more work and possibly too time-consuming during this workshop.)
 
-4. Your IDE (Visual Studio Code) or code editor (VIM ftw!)
+## 6. Your IDE (Visual Studio Code) or code editor (VIM ftw!)
 
-5. (Mac only - this step is not required for Windows or Linux) Homebrew https://brew.sh/ (There are pre-built binaries for Linux/Windows.)
+## 7. (Mac only - this step is not required for Windows or Linux) Homebrew https://brew.sh/ (There are pre-built binaries for Linux/Windows.)
 
-6. Install the Fastly CLI.
+## 8. Install the Fastly CLI.
 
 Fastly's CLI "fastly" is an [open-source](https://github.com/fastly/cli) command line tool for interacting with the [Fastly API](https://developer.fastly.com/reference/api). Use it to create services, manage backends and domains, upload VCL or build and deploy Compute packages. Convenient access to Fastly from where you are working with your code, or from your CI environment
 https://developer.fastly.com/learning/tools/cli/#installing
 
-7. Check the installation
+## 9. Check the installation
 
 `$ fastly version`
 
