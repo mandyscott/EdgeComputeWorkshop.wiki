@@ -9,13 +9,13 @@
 > * Fastly currently supports the following languages with SDKs:
 
 > > 1. JavaScript / NodeJS https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
-> > > * Compiling JavaScript applications for Compute@Edge requires a recent version of [Node.js](https://nodejs.org/) (>= 16.6). Before building the app, you also need to be able to install dependencies using the [npm package manager](https://www.npmjs.com/) or an alternative.
+> > > * Compiling JavaScript applications for Compute requires a recent version of [Node.js](https://nodejs.org/) (>= 16.6). Before building the app, you also need to be able to install dependencies using the [npm package manager](https://www.npmjs.com/) or an alternative.
 > > 2. Rust https://www.rust-lang.org/tools/install
-> > > * Compiling Rust applications for Compute@Edge requires that you have rustup installed, along with Rust's stable channel and the wasm32-wasi toolchain. Install Rust and its dependencies using rustup so you can begin building Compute@Edge services. More detailed steps can be found at https://developer.fastly.com/learning/compute/#install-language-tooling under the "Rust" section.
+> > > * Compiling Rust applications for Compute requires that you have rustup installed, along with Rust's stable channel and the wasm32-wasi toolchain. Install Rust and its dependencies using rustup so you can begin building Compute services. More detailed steps can be found at https://developer.fastly.com/learning/compute/#install-language-tooling under the "Rust" section.
 > > 3. Go https://go.dev/doc/install
-> > > * Compiling Go applications for Compute@Edge requires Go 1.21 or higher.
+> > > * Compiling Go applications for Compute requires Go 1.21 or higher.
 > > 4. TinyGo https://tinygo.org/getting-started/install/
-> > > * Compiling TinyGo applications for Compute@Edge requires [TinyGo](https://tinygo.org/) 0.26.0 or higher.
+> > > * Compiling TinyGo applications for Compute requires [TinyGo](https://tinygo.org/) 0.26.0 or higher.
 
 > * You may also choose to use another language if you are prepared and able to compile your code to a WASM binary (This will be much more work and possibly too time-consuming during this workshop.)
 
@@ -25,7 +25,7 @@
 
 6. Install the Fastly CLI.
 
-Fastly's CLI "fastly" is an [open-source](https://github.com/fastly/cli) command line tool for interacting with the [Fastly API](https://developer.fastly.com/reference/api). Use it to create services, manage backends and domains, upload VCL or build and deploy Compute@Edge packages. Convenient access to Fastly from where you are working with your code, or from your CI environment
+Fastly's CLI "fastly" is an [open-source](https://github.com/fastly/cli) command line tool for interacting with the [Fastly API](https://developer.fastly.com/reference/api). Use it to create services, manage backends and domains, upload VCL or build and deploy Compute packages. Convenient access to Fastly from where you are working with your code, or from your CI environment
 https://developer.fastly.com/learning/tools/cli/#installing
 
 7. Check the installation
@@ -89,17 +89,65 @@ ${\color{lightgreen}Answer: }$ I changed the title and replaced the iframe with 
 
 ## 2. Caching Concepts
 
+${\color{fuchsia}Challenge: }$ Using the Readthrough cache, provided by default in your language's Fastly SDK, change the ttl for a page. https://developer.fastly.com/learning/concepts/edge-state/cache/#readthrough-cache
+
+${\color{lightgreen}Answer: }$ .
+
 ## 3. Load Balancing
+
+${\color{fuchsia}Challenge: }$ .
+
+${\color{lightgreen}Answer: }$ .
 
 https://developer.fastly.com/learning/concepts/load-balancing/
 
 ## 4. Service Chaining and Shielding
 
-![Service Chaining](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/448f1232-ec0c-4f2e-8e4f-0810f1d51848)
+If you are not already familiar with the concepts of service chaining and shielding, please have a quite look at:
+https://developer.fastly.com/learning/concepts/service-chaining/
+https://developer.fastly.com/learning/concepts/shielding/
 
-Currently, Compute@Edge does not support shielding
-![Shielding](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/1f00aaf3-ad66-41e6-b29c-abf8ded27270)
+Currently, Compute does not support some of the functionality you may be used to using in VCL, including:
+- Compute supports setting cache......
+- Compute does not support shielding
 
-![Chaining vs Shielding](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/5ba8f287-7530-403c-9d6f-690690ebb0f8)
+${\color{fuchsia}Challenge: }$ .
 
-<img width="1788" alt="Screenshot 2023-10-16 at 7 56 44 pm" src="">
+${\color{lightgreen}Answer: }$ .
+
+## 5. Write your own template engine at the edge
+
+https://developer.fastly.com/solutions/examples/template-engine-stream-transform/
+
+${\color{fuchsia}Challenge: }$ .
+
+${\color{lightgreen}Answer: }$ .
+
+## 6. Use existing frameworks to build your service
+
+We just launched [expressly](https://expressly.edgecompute.app/), a lightweight and minimalist routing layer for JavaScript apps running on Fastly's Compute@Edge, and inspired by the popular Node.js framework, [Express](https://expressjs.com/).
+https://expressly.edgecompute.app/
+https://www.fastly.com/blog/write-less-do-more-at-the-edge-introducing-expressly
+
+${\color{fuchsia}Challenge: }$ .
+
+${\color{lightgreen}Answer: }$ .
+
+## 7. Use external APIs for enrichment
+
+${\color{fuchsia}Challenge: }$ .
+
+${\color{lightgreen}Answer: }$ .
+
+## 8. BYO coding language
+
+${\color{fuchsia}Challenge: }$ .
+
+${\color{lightgreen}Answer: }$ .
+
+# 5. Useful Links
+
+* ![Compute Limitations and Constraints](https://developer.fastly.com/learning/compute/#limitations-and-constraints)
+* ![Fastly Account Resource Limits](https://docs.fastly.com/en/guides/resource-limits)
+
+Note: if you have a paid account, we can often increase these limitations to better suit your needs!
