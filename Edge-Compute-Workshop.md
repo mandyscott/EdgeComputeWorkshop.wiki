@@ -37,9 +37,9 @@ https://developer.fastly.com/learning/tools/cli/#installing
 
 1. Create a new empty directory for your project and go into it
 
-`mkdir hello-world && cd hello-world` (or the equivalent in your OS)
+`mkdir stardust && cd stardust` (or the equivalent in your OS)
 
-In this case we are naming the project "hello-world" but feel free to use a name of your choice.
+In this case we are naming the project "stardust" but feel free to use a name of your choice.
 
 2. Initialise a project
 
@@ -79,7 +79,7 @@ In your browser you should see this:
 
 While not important for the first few simpler exercises, please be aware there are some considerations around the sizes of memory and data for Compute, see the links in section [5. Useful Links](https://github.com/mandyscott/EdgeComputeWorkshop/wiki/Edge-Compute-Workshop#5-useful-links)
 
-## 1. Hello World
+## 1. Hello Universe 🔭⭐🪐
 
 If you have not done so already following the instructions above, do `fastly compute init` for the language of your choice.
 
@@ -90,7 +90,7 @@ ${\color{lightgreen}Answer: }$ I changed the title and replaced the iframe with 
 <img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
 <img width="391" alt="Screenshot 2023-10-17 at 1 13 19 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/375d2a98-758a-4ed4-989c-250b0ba2dc78">
 
-## 2. Caching Concepts
+## 2. Fastly Concepts
 
 ${\color{fuchsia}Challenge: }$ Using the Readthrough cache, provided by default in your language's Fastly SDK, change the ttl for a page. https://developer.fastly.com/learning/concepts/edge-state/cache/#readthrough-cache
 
