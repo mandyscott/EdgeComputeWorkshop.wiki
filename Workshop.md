@@ -1,3 +1,11 @@
+#### 1a. 
+##### 1a. 
+###### 1a. 
+####### 1a. 
+######## 1a. 
+######### 1a. 
+
+
 # 1. Prerequisites
 
 1. Laptop or Computer (Mac/Linux/Windows)
@@ -152,7 +160,6 @@ ${\color{lightgreen}Hint: }$ .
 
 # 5. Answers
 
-#### 1a. 
 <img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
 
 # 6. Useful Links and Resources
