@@ -45,13 +45,16 @@ In this case we are naming the project "stardust" but feel free to use a name of
 
 `$ fastly compute init`
 
-Follow the instructions in the prompts. If you are using JavaScript, you should say yes to run `npm install`.
+Follow the instructions in the prompts.
+* If you are using JavaScript, you should say yes to run `npm install`.
+* I am using the project name "stardust".
 
-
+<img width="798" alt="Untitled 2" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/85904dd5-9b00-4049-8ca2-2de9a577b6af">
 
 3. Locally run and test
 
 `$ fastly compute serve`
+* You will see a warning about no backends defined, just ignore that for now.
 
 ![fastly-compute-init](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/6c914c86-9295-4a8e-8470-afcd5fd69879)
 
