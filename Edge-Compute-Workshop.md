@@ -86,24 +86,24 @@ While not important for the first few simpler exercises, please be aware there a
 
 If you have not done so already following the instructions above, do `fastly compute init` for the language of your choice.
 
-${\color{fuchsia}Challenge: }$ Update the contents of the page to include your name or some other recognizable change.
+${\color{fuchsia}Challenge 1a: }$ Update the contents of the page to include your name or some other recognizable change.
 
-${\color{lightgreen}Answer: }$ I changed the title and replaced the iframe with my own content.
+${\color{lightgreen}Hint: }$ In the HTML, I changed the title and replaced the iframe with my own content.
 
 <img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
 <img width="391" alt="Screenshot 2023-10-17 at 1 13 19 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/375d2a98-758a-4ed4-989c-250b0ba2dc78">
 
 ## 2. Fastly Concepts
 
-${\color{fuchsia}Challenge: }$ Using the Readthrough cache, provided by default in your language's Fastly SDK, change the ttl for a page. https://developer.fastly.com/learning/concepts/edge-state/cache/#readthrough-cache
+${\color{fuchsia}Challenge 2a: }$ Using the Readthrough cache, provided by default in your language's Fastly SDK, change the ttl for a page. https://developer.fastly.com/learning/concepts/edge-state/cache/#readthrough-cache
 
-${\color{lightgreen}Answer: }$ .
+${\color{lightgreen}Hint: }$ .
 
 ## 3. Load Balancing
 
-${\color{fuchsia}Challenge: }$ .
+${\color{fuchsia}Challenge 3a: }$ .
 
-${\color{lightgreen}Answer: }$ .
+${\color{lightgreen}Hint: }$ .
 
 https://developer.fastly.com/learning/concepts/load-balancing/
 
@@ -117,17 +117,17 @@ Currently, Compute does not support some of the functionality you may be used to
 - Compute supports setting cache......
 - Compute does not support shielding
 
-${\color{fuchsia}Challenge: }$ .
+${\color{fuchsia}Challenge 4a: }$ .
 
-${\color{lightgreen}Answer: }$ .
+${\color{lightgreen}Hint: }$ .
 
 ## 5. Write your own template engine at the edge
 
 https://developer.fastly.com/solutions/examples/template-engine-stream-transform/
 
-${\color{fuchsia}Challenge: }$ .
+${\color{fuchsia}Challenge 5a: }$ .
 
-${\color{lightgreen}Answer: }$ .
+${\color{lightgreen}Hint: }$ .
 
 ## 6. Use existing frameworks to build your service
 
@@ -135,21 +135,21 @@ We just launched [expressly](https://expressly.edgecompute.app/), a lightweight 
 https://expressly.edgecompute.app/
 https://www.fastly.com/blog/write-less-do-more-at-the-edge-introducing-expressly
 
-${\color{fuchsia}Challenge: }$ .
+${\color{fuchsia}Challenge 6a: }$ .
 
-${\color{lightgreen}Answer: }$ .
+${\color{lightgreen}Hint: }$ .
 
 ## 7. Use external APIs for enrichment
 
-${\color{fuchsia}Challenge: }$ .
+${\color{fuchsia}Challenge 7a: }$ .
 
-${\color{lightgreen}Answer: }$ .
+${\color{lightgreen}Hint: }$ .
 
 ## 8. BYO coding language
 
-${\color{fuchsia}Challenge: }$ .
+${\color{fuchsia}Challenge 8a: }$ .
 
-${\color{lightgreen}Answer: }$ .
+${\color{lightgreen}Hint: }$ .
 
 # 5. Useful Links and Resources
 
