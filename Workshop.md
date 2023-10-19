@@ -1,11 +1,3 @@
-#### 1a. 
-##### 1a. 
-###### 1a. 
-####### 1a. 
-######## 1a. 
-######### 1a. 
-
-
 # 1. Prerequisites
 
 1. Laptop or Computer (Mac/Linux/Windows)
