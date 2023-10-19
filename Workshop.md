@@ -1,14 +1,14 @@
-# 1. Prerequisites
+# 1. Prerequisites 📝✅
 
-1. Laptop or Computer (Mac/Linux/Windows)
+1. Laptop or Computer (Mac/Linux/Windows) 💻
 
-2. Internet access
+2. Internet access 🛜
 
-3. Practical working knowledge of a programming language, preferably one of the supported SDK languages listed below.
+3. Practical working knowledge of a programming language, preferably one of the supported SDK languages listed below. 📝🔍👀
 
-4. Git https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+4. Git https://git-scm.com/book/en/v2/Getting-Started-Installing-Git 📝🔍👀
 
-5. Your preferred development language tooling
+5. Your preferred development language tooling 💻📝*️⃣
 > * Fastly currently supports the following languages with SDKs:
 > > 1. JavaScript / NodeJS https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
 > > > * Compiling JavaScript applications for Compute requires a recent version of [Node.js](https://nodejs.org/) (>= 16.6). Before building the app, you also need to be able to install dependencies using the [npm package manager](https://www.npmjs.com/) or an alternative.
@@ -20,20 +20,20 @@
 > > > * Compiling TinyGo applications for Compute requires [TinyGo](https://tinygo.org/) 0.26.0 or higher.
 > * You may also choose to use another language if you are prepared and able to compile your code to a WASM binary (This will be much more work and possibly too time-consuming during this workshop.)
 
-6. Your IDE (Visual Studio Code) or code editor (VIM ftw!)
+6. Your IDE (Visual Studio Code) or code editor (VIM ftw!) ✅
 
-7. (Mac only - this step is not required for Windows or Linux) Homebrew https://brew.sh/ (There are pre-built binaries for Linux/Windows.)
+7. (Mac only - this step is not required for Windows or Linux) Homebrew https://brew.sh/ (There are pre-built binaries for Linux/Windows.) 🍏
 
-8. Install the Fastly CLI.
+8. Install the Fastly CLI. 🖖
 
 Fastly's CLI "fastly" is an [open-source](https://github.com/fastly/cli) command line tool for interacting with the [Fastly API](https://developer.fastly.com/reference/api). Use it to create services, manage backends and domains, upload VCL or build and deploy Compute packages. Convenient access to Fastly from where you are working with your code, or from your CI environment
 https://developer.fastly.com/learning/tools/cli/#installing
 
-9. Check the installation
+9. Check the installation 🛠️
 
 `$ fastly version`
 
-# 2. Getting Started Instructions
+# 2. Getting Started Instructions 🏃‍♀️
 
 1. Create a new empty directory for your project and go into it
 
@@ -66,7 +66,7 @@ In your browser you should see this:
 
 <img width="1164" alt="Screenshot 2023-10-17 at 12 40 15 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/9ee999b0-e1e0-4ef9-9636-44575e414e11">
 
-# 3. Publish and Run on Fastly
+# 3. Publish and Run on Fastly 📚🌟🌈
 
 1. Create a Fastly API User Token https://docs.fastly.com/en/guides/using-api-tokens (not an Automation token for now).
 
@@ -78,7 +78,7 @@ In your browser you should see this:
 
 `$ fastly compute publish`
 
-# 4. Exercises
+# 4. Exercises 📚✏️🤓
 
 While not important for the first few simpler exercises, please be aware there are some considerations around the sizes of memory and data for Compute, see the links in section [5. Useful Links](https://github.com/mandyscott/EdgeComputeWorkshop/wiki/Edge-Compute-Workshop#5-useful-links)
 
@@ -150,11 +150,11 @@ ${\color{fuchsia}Challenge 8a: }$ .
 
 ${\color{lightgreen}Hint: }$ .
 
-# 5. Answers
+# 5. Answers 👍👎🤔
 
 <img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
 
-# 6. Useful Links and Resources
+# 6. Useful Links and Resources ⛏🧱
 
 * [Glitch](https://glitch.com/) for an easy way to have a backend in your project
 * [Compute Limitations and Constraints](https://developer.fastly.com/learning/compute/#limitations-and-constraints)
