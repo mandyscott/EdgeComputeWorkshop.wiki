@@ -80,7 +80,7 @@ In your browser you should see this:
 
 # 4. Exercises 📚✏️🤓
 
-While not important for the first few simpler exercises, please be aware there are some considerations around the sizes of memory and data for Compute, see the links in section [5. Useful Links](https://github.com/mandyscott/EdgeComputeWorkshop/wiki/Edge-Compute-Workshop#5-useful-links)
+While not important for the first few simpler exercises, please be aware there are some considerations around the sizes of memory and data for Compute, see the links in section [5. Useful Links](https://github.com/mandyscott/EdgeComputeWorkshop/wiki/Workshop#5-useful-links-and-resources-)
 
 ## 1. Hello Universe 🔭⭐🪐
 
@@ -150,14 +150,14 @@ ${\color{fuchsia}Challenge 8a: }$ .
 
 ${\color{lightgreen}Hint: }$ .
 
-# 5. Answers 👍👎🤔
-
-<img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
-
-# 6. Useful Links and Resources ⛏🧱
+# 5. Useful Links and Resources ⛏🧱
 
 * [Glitch](https://glitch.com/) for an easy way to have a backend in your project
 * [Compute Limitations and Constraints](https://developer.fastly.com/learning/compute/#limitations-and-constraints)
 * [Fastly Account Resource Limits](https://docs.fastly.com/en/guides/resource-limits)
 
 Note: if you have a paid account, we can often increase these limitations to better suit your needs!
+
+# 6. Answers 👍👎🤔
+
+<img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
