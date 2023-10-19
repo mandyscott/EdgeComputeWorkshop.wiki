@@ -90,7 +90,6 @@ ${\color{fuchsia}Challenge 1a: }$ Update the contents of the page to include you
 
 ${\color{lightgreen}Hint: }$ In the HTML, I changed the title and replaced the iframe with my own content.
 
-<img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
 <img width="391" alt="Screenshot 2023-10-17 at 1 13 19 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/375d2a98-758a-4ed4-989c-250b0ba2dc78">
 
 ## 2. Fastly Concepts
@@ -151,7 +150,12 @@ ${\color{fuchsia}Challenge 8a: }$ .
 
 ${\color{lightgreen}Hint: }$ .
 
-# 5. Useful Links and Resources
+# 5. Answers
+
+#### 1a. 
+<img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
+
+# 6. Useful Links and Resources
 
 * [Glitch](https://glitch.com/) for an easy way to have a backend in your project
 * [Compute Limitations and Constraints](https://developer.fastly.com/learning/compute/#limitations-and-constraints)
