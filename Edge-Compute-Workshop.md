@@ -45,7 +45,7 @@ In this case we are naming the project "hello-world" but feel free to use a name
 
 `$ fastly compute init`
 
-Follow the instructions in the prompts:
+Follow the instructions in the prompts. If you are using JavaScript, you should say yes to run `npm install`.
 
 ![fastly-compute-init](https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/ce350c3e-21de-4def-b874-630aae9b6163)
 
