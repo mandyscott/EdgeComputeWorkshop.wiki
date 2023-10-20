@@ -100,9 +100,10 @@ ${\color{fuchsia}Challenge\space2a: }$ Instead of serving a generated page (aka 
 
 ${\color{lightgreen}Hint: }$ Define a backend in the configuration (TOML file) and use it in your code.
 
+
 https://developer.fastly.com/reference/compute/fastly-toml/#backends
 
-https://developer.fastly.com/learning/compute/javascript/#communicating-with-backend-servers-and-the-fastly-cache).
+https://developer.fastly.com/learning/compute/javascript/#communicating-with-backend-servers-and-the-fastly-cache.
 
 ${\color{fuchsia}Challenge\space2b: }$ Using the Readthrough cache, provided by default in your language's Fastly SDK, change the ttl for a page. https://developer.fastly.com/learning/concepts/edge-state/cache/#readthrough-cache
 
