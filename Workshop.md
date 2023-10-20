@@ -68,11 +68,15 @@ In your browser you should see this:
 
 # 3. Publish and Run on Fastly 📚🌟🌈
 
-1. Create a Fastly API User Token https://docs.fastly.com/en/guides/using-api-tokens (not an Automation token for now).
+1. Use a token supplied to you in the Workshop, or create a new Fastly API User Token https://docs.fastly.com/en/guides/using-api-tokens (not an Automation token for now).
 
 2. Set up your credentials in the Fastly CLI. This is optional until you reach the publish or deploy step and want to push your code to Fastly. For this, you will need your API Token.
 
 `$ fastly profile create`
+
+**Note:** if you did create an automation token in the previous step instead of a user token, you will need to supply the "--automation-token" flag. This is NOT required for a user token.
+
+`$ fastly profile create --automation-token`
 
 3. Push to Fastly
 
