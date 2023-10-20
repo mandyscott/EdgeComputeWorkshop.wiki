@@ -86,7 +86,7 @@ While not important for the first few simpler exercises, please be aware there a
 
 If you have not done so already following the instructions above, do `fastly compute init` for the language of your choice.
 
-${\color{fuchsia}Challenge\space 1a:}$ Update the contents of the page to include your name or some other recognizable change.
+${\color{fuchsia}Challenge\space 1:}$ Update the contents of the page to include your name or some other recognisable change.
 
 ${\color{lightgreen}Hint:}$ In the HTML, I changed the title and replaced the iframe with my own content.
 
@@ -94,7 +94,17 @@ ${\color{lightgreen}Hint:}$ In the HTML, I changed the title and replaced the if
 
 ## 2. Fastly Concepts
 
-${\color{fuchsia}Challenge\space2a: }$ Using the Readthrough cache, provided by default in your language's Fastly SDK, change the ttl for a page. https://developer.fastly.com/learning/concepts/edge-state/cache/#readthrough-cache
+Fastly uses....
+
+${\color{fuchsia}Challenge\space2a: }$ Instead of serving a generated page (aka synthetic) from your app, setup a backend in your compute service to use https://green.fastlyforward.com.au/ and serve that as your page instead.
+
+${\color{lightgreen}Hint: }$ Define a backend in the configuration (TOML file) and use it in your code.
+
+https://developer.fastly.com/reference/compute/fastly-toml/#backends
+
+https://developer.fastly.com/learning/compute/javascript/#communicating-with-backend-servers-and-the-fastly-cache).
+
+${\color{fuchsia}Challenge\space2b: }$ Using the Readthrough cache, provided by default in your language's Fastly SDK, change the ttl for a page. https://developer.fastly.com/learning/concepts/edge-state/cache/#readthrough-cache
 
 ${\color{lightgreen}Hint: }$ .
 
@@ -155,6 +165,7 @@ ${\color{lightgreen}Hint: }$ .
 * [Glitch](https://glitch.com/) for an easy way to have a backend in your project
 * [Compute Limitations and Constraints](https://developer.fastly.com/learning/compute/#limitations-and-constraints)
 * [Fastly Account Resource Limits](https://docs.fastly.com/en/guides/resource-limits)
+* [Glossary](https://developer.fastly.com/reference/glossary/)
 
 Note: if you have a paid account, we can often increase these limitations to better suit your needs!
 
@@ -168,5 +179,5 @@ Remove the iframe from the original HTML source and replace with content of your
 
 <img width="618" alt="Screenshot 2023-10-17 at 1 00 09 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/cb8baab2-e0f6-4746-aee3-bd3bac314b84">
 
-## Solution 2
+## Solution 2a
 
