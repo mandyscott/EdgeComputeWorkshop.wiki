@@ -92,9 +92,7 @@ ${\color{lightgreen}Hint:}$ In the HTML, I changed the title and replaced the if
 
 <img width="391" alt="Screenshot 2023-10-17 at 1 13 19 pm" src="https://github.com/mandyscott/EdgeComputeWorkshop/assets/202191/375d2a98-758a-4ed4-989c-250b0ba2dc78">
 
-## 2. Fastly Concepts
-
-Fastly uses....
+## 2. Serverless Concepts
 
 ${\color{fuchsia}Challenge\space2a: }$ Instead of serving a generated page (aka synthetic) from your app, setup a backend in your compute service to use https://green.fastlyforward.com.au/ and serve that as your page instead.
 
@@ -103,10 +101,14 @@ ${\color{lightgreen}Hint: }$ Define a backend in the configuration (TOML file) a
 **Helpful Links**
 * https://developer.fastly.com/learning/compute/javascript/#communicating-with-backend-servers-and-the-fastly-cache
 * https://developer.fastly.com/reference/compute/fastly-toml/#backends
+* https://developer.fastly.com/learning/compute/#limitations-and-constraints
 
-${\color{fuchsia}Challenge\space2b: }$ Using the Readthrough cache, provided by default in your language's Fastly SDK, change the ttl for a page. https://developer.fastly.com/learning/concepts/edge-state/cache/#readthrough-cache
+${\color{fuchsia}Challenge\space2b: }$ Using the Readthrough cache, provided by default in your language's Fastly SDK, change the ttl for a page.
 
-${\color{lightgreen}Hint: }$ .
+${\color{lightgreen}Hint: }$ Use the built-in capabilities of the language SDK to change the TTL for your request.
+
+**Helpful Links**
+* https://developer.fastly.com/learning/concepts/edge-state/cache/#readthrough-cache
 
 ## 3. Load Balancing
 
