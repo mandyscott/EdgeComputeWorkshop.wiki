@@ -1,1 +1,0 @@
-Please see [Edge Compute Workshop](https://github.com/mandyscott/EdgeComputeWorkshop/wiki)
